@@ -4,7 +4,7 @@ session_start();
 
 <!DOCTYPE html>
 <html lang="it">
-    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="indexStyle.css">
 <head>
     <meta charset="UTF-8">
     <title>document</title>
@@ -18,10 +18,6 @@ session_start();
         <a href="services\login.php">Login / Sessione Utente</a>
         <a href="services\products.php">Carrello Spesa</a>
     </div>
-
-    <p style="margin-top: 50px; color: #666;">
-        © <?php echo date("Y"); ?> - Esempio PHP con sessioni
-    </p>
 
 </body>
 </html>

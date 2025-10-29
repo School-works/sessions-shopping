@@ -34,16 +34,21 @@ if ($_SERVER["REQUEST_METHOD"] == "POST") {
 <head>
     <meta charset="UTF-8">
     <title>Login</title>
+    <link rel="stylesheet" href="../servicesStyle/loginStyle.css">
 </head>
 <body>
-    <h2>Login</h2>
+    <div class="container">
+        <h2>Login</h2>
 
-    <?php if ($errore) echo "<p style='color:red;'>$errore</p>"; ?>
+        <?php if ($errore): ?>
+            <p class="error"><?= $errore; ?></p>
+        <?php endif; ?>
 
-    <form method="post">
-        <label>Username: <input type="text" name="username" required></label><br>
-        <label>Password: <input type="password" name="password" required></label><br>
-        <button type="submit">Accedi</button>
-    </form>
+        <form method="post">
+            <label>Username:<br><input type="text" name="username" required></label>
+            <label>Password:<br><input type="password" name="password" required></label>
+            <button type="submit">Accedi</button>
+        </form>
+    </div>
 </body>
 </html>

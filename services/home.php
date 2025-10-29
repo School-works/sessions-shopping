@@ -18,10 +18,14 @@ $secondi = $tempo_trascorso % 60;
 <head>
     <meta charset="UTF-8">
     <title>Home</title>
+    <link rel="stylesheet" href="../servicesStyle/homeStyle.css">
 </head>
 <body>
-    <h2>Benvenuto, <?php echo htmlspecialchars($utente); ?>!</h2>
-    <p>Sei loggato da <?php echo "$minuti minuti e $secondi secondi."; ?></p>
-    <a href="logout.php">Logout</a>
+    <div class="container">
+        <h2>Benvenuto, <?php echo htmlspecialchars($utente); ?>!</h2>
+        <p>Sei loggato da <?php echo "$minuti minuti e $secondi secondi."; ?></p>
+        <a href="logout.php">Logout</a>
+    </div>
 </body>
 </html>
+

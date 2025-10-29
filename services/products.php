@@ -14,22 +14,25 @@ $prodotti = [
 <head>
     <meta charset="UTF-8">
     <title>Prodotti</title>
+    <link rel="stylesheet" href="../servicesStyle/productsStyle.css">
 </head>
 <body>
-    <h2>Catalogo Prodotti</h2>
+    <div class="container">
+        <h2>Catalogo Prodotti</h2>
 
-    <ul>
-        <?php foreach ($prodotti as $id => $p): ?>
-            <li>
-                <?php echo $p["nome"]; ?> - €<?php echo $p["prezzo"]; ?>
-                <form action="shoppingCart.php" method="post" style="display:inline;">
-                    <input type="hidden" name="id" value="<?php echo $id; ?>">
-                    <button type="submit">Aggiungi al carrello</button>
-                </form>
-            </li>
-        <?php endforeach; ?>
-    </ul>
+        <ul>
+            <?php foreach ($prodotti as $id => $p): ?>
+                <li>
+                    <?= $p["nome"]; ?> - €<?= $p["prezzo"]; ?>
+                    <form action="shoppingCart.php" method="post">
+                        <input type="hidden" name="id" value="<?= $id; ?>">
+                        <button type="submit">Aggiungi al carrello</button>
+                    </form>
+                </li>
+            <?php endforeach; ?>
+        </ul>
 
-    <a href="shoppingCart.php">Vai al carrello</a>
+        <a href="shoppingCart.php">Vai al carrello</a>
+    </div>
 </body>
 </html>

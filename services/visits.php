@@ -22,13 +22,16 @@ $_SESSION['ultima_visita'] = date("d/m/Y H:i:s");
 <head>
     <meta charset="UTF-8">
     <title>Contatore visite</title>
+    <link rel="stylesheet" href="../servicesStyle/visitsStyle.css">
 </head>
 <body>
-    <h2>Hai visitato questa pagina <?php echo $_SESSION['contatore']; ?> volte durante questa sessione.</h2>
-    <p>Ultima visita: <?php echo $data_ultima_visita; ?></p>
+    <div class="container">
+        <h2>Hai visitato questa pagina <?= $_SESSION['contatore']; ?> volte durante questa sessione.</h2>
+        <p>Ultima visita: <?= htmlspecialchars($data_ultima_visita); ?></p>
 
-    <form method="post">
-        <button type="submit" name="azzera">Azzera contatore</button>
-    </form>
+        <form method="post">
+            <button type="submit" name="azzera">Azzera contatore</button>
+        </form>
+    </div>
 </body>
 </html>
