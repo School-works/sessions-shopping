@@ -1,22 +1,27 @@
-
-<?php 
-
-
+<?php
+session_start();
 ?>
 
 <!DOCTYPE html>
-<html lang="en">
+<html lang="it">
+    <link rel="stylesheet" href="style.css">
 <head>
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
-    <link rel="stylesheet" href="style.css">
-    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
-
+    <title>document</title>
 </head>
 <body>
-    
-    
-    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+
+
+    <div class="menu">
+        <h3>Esercizi disponibili:</h3>
+        <a href="services\visits.php">Contatore Visite</a>
+        <a href="services\login.php">Login / Sessione Utente</a>
+        <a href="services\products.php">Carrello Spesa</a>
+    </div>
+
+    <p style="margin-top: 50px; color: #666;">
+        © <?php echo date("Y"); ?> - Esempio PHP con sessioni
+    </p>
 
 </body>
+</html>

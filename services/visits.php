@@ -3,7 +3,7 @@ session_start();
 
 if (isset($_POST['azzera'])) {
     session_destroy();
-    header("Location: visite.php");
+    header("Location: visits.php");
     exit;
 }
 
